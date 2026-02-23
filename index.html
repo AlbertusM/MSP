@@ -10,9 +10,10 @@
     <style>
         :root {
             --primary-color: #ffffff;
-            --secondary-color: #5e17eb;
-            --accent-color: #ff6b35;
-            --light-purple: #f0e6ff;
+            --secondary-color: #0066CC;  /* Deep blue from logo */
+            --accent-color: #7FD13B;     /* Vibrant green from logo */
+            --teal-color: #00A896;       /* Teal transition color */
+            --light-bg: #f8f9fa;
         }
 
     * {
@@ -125,16 +126,16 @@
     
     /* Navigation */
     .navbar {
-        background: rgba(94, 23, 235, 0.95) !important;
+        background: rgba(0, 102, 204, 0.95) !important;
         backdrop-filter: blur(10px);
         padding: 1rem 0;
-        box-shadow: 0 4px 20px rgba(94, 23, 235, 0.1);
+        box-shadow: 0 4px 20px rgba(0, 102, 204, 0.1);
         transition: all 0.3s ease;
     }
     
     .navbar.scrolled {
-        background: rgba(94, 23, 235, 0.98) !important;
-        box-shadow: 0 4px 30px rgba(94, 23, 235, 0.2);
+        background: rgba(0, 102, 204, 0.98) !important;
+        box-shadow: 0 4px 30px rgba(0, 102, 204, 0.2);
     }
     
     .navbar-brand {
@@ -171,7 +172,7 @@
     
     /* Hero Section */
     .hero {
-        background: linear-gradient(135deg, #5e17eb 0%, #7c3aed 50%, #8b5cf6 100%);
+        background: linear-gradient(135deg, #0066CC 0%, #00A896 50%, #7FD13B 100%);
         color: white;
         padding: 140px 0 120px;
         min-height: 700px;
@@ -188,8 +189,8 @@
         left: 0;
         right: 0;
         bottom: 0;
-        background: radial-gradient(circle at 20% 50%, rgba(255, 107, 53, 0.15) 0%, transparent 50%),
-                    radial-gradient(circle at 80% 50%, rgba(139, 92, 246, 0.2) 0%, transparent 50%);
+        background: radial-gradient(circle at 20% 50%, rgba(127, 209, 59, 0.15) 0%, transparent 50%),
+                    radial-gradient(circle at 80% 50%, rgba(0, 168, 150, 0.2) 0%, transparent 50%);
         pointer-events: none;
     }
     
@@ -221,13 +222,13 @@
         font-weight: 600;
         border-radius: 50px;
         transition: all 0.3s ease;
-        box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+        box-shadow: 0 4px 15px rgba(127, 209, 59, 0.3);
     }
     
     .btn-primary:hover {
-        background: #e55a2b;
+        background: #6bc02e;
         transform: translateY(-3px);
-        box-shadow: 0 8px 25px rgba(255, 107, 53, 0.4);
+        box-shadow: 0 8px 25px rgba(127, 209, 59, 0.4);
     }
     
     .btn-outline-light {
@@ -261,7 +262,7 @@
     .section-title h2 {
         font-size: 3rem;
         font-weight: 800;
-        background: linear-gradient(135deg, var(--secondary-color) 0%, #7c3aed 100%);
+        background: linear-gradient(135deg, var(--secondary-color) 0%, var(--teal-color) 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
@@ -303,14 +304,14 @@
     
     .service-card:hover {
         transform: translateY(-10px);
-        box-shadow: 0 15px 40px rgba(94, 23, 235, 0.15);
-        border-color: var(--light-purple);
+        box-shadow: 0 15px 40px rgba(0, 102, 204, 0.15);
+        border-color: rgba(0, 168, 150, 0.2);
     }
     
     .service-icon {
         width: 70px;
         height: 70px;
-        background: linear-gradient(135deg, var(--secondary-color) 0%, #7c3aed 100%);
+        background: linear-gradient(135deg, var(--secondary-color) 0%, var(--teal-color) 100%);
         border-radius: 20px;
         display: flex;
         align-items: center;
@@ -323,7 +324,7 @@
     
     .service-card:hover .service-icon {
         transform: rotate(5deg) scale(1.1);
-        background: linear-gradient(135deg, var(--accent-color) 0%, #ff8555 100%);
+        background: linear-gradient(135deg, var(--teal-color) 0%, var(--accent-color) 100%);
     }
     
     .service-card h3 {
@@ -340,7 +341,7 @@
     
     /* Why Choose Us */
     .why-choose {
-        background: linear-gradient(135deg, var(--light-purple) 0%, #ffffff 100%);
+        background: linear-gradient(135deg, rgba(127, 209, 59, 0.08) 0%, #ffffff 100%);
         padding: 100px 0 120px;
         position: relative;
     }
@@ -358,14 +359,14 @@
     
     .feature-item:hover {
         transform: translateX(10px);
-        box-shadow: 0 8px 30px rgba(94, 23, 235, 0.1);
+        box-shadow: 0 8px 30px rgba(0, 102, 204, 0.1);
         border-left-color: var(--accent-color);
     }
     
     .feature-icon {
         width: 60px;
         height: 60px;
-        background: linear-gradient(135deg, var(--accent-color) 0%, #ff8555 100%);
+        background: linear-gradient(135deg, var(--teal-color) 0%, var(--accent-color) 100%);
         border-radius: 15px;
         display: flex;
         align-items: center;
@@ -391,7 +392,7 @@
     
     /* CTA Section */
     .cta {
-        background: linear-gradient(135deg, #5e17eb 0%, #7c3aed 100%);
+        background: linear-gradient(135deg, #0066CC 0%, #00A896 100%);
         color: white;
         padding: 100px 0 120px;
         text-align: center;
@@ -406,7 +407,7 @@
         left: -50%;
         width: 200%;
         height: 200%;
-        background: radial-gradient(circle, rgba(255,107,53,0.1) 0%, transparent 70%);
+        background: radial-gradient(circle, rgba(127, 209, 59, 0.1) 0%, transparent 70%);
         animation: pulse 15s infinite;
     }
     
@@ -500,7 +501,7 @@
                 </ul>
             </div>
         </div>
-</nav>
+    </nav>
 
 <!-- Hero Section -->
 <section id="home" class="hero">
@@ -583,7 +584,7 @@
         </div>
     </div>
     
-    <div class="wave-top" style="--wave-color: #f0e6ff;">
+    <div class="wave-top" style="--wave-color: rgba(127, 209, 59, 0.08);">
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
             <path d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,58.7C960,64,1056,64,1152,58.7C1248,53,1344,43,1392,37.3L1440,32L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
         </svg>
@@ -647,7 +648,7 @@
         </div>
     </div>
     
-    <div class="wave-divider" style="--wave-color: #5e17eb;">
+    <div class="wave-divider" style="--wave-color: #0066CC;">
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
             <path d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,58.7C960,64,1056,64,1152,58.7C1248,53,1344,43,1392,37.3L1440,32L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
         </svg>
